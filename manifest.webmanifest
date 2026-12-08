@@ -1,0 +1,25 @@
+{
+  "name": "Mestergjerde AS",
+  "short_name": "Mestergjerde",
+  "description": "Mestergjerde AS er en snekkerbedrift i Hakadal. Fortell oss hva du vil ha gjort, så tar vi en prat om oppdraget.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8e2b23",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
